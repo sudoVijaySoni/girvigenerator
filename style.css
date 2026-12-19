@@ -67,7 +67,7 @@ body {
 
 .top-header {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-end;
   align-items: flex-start;
   border-bottom: 2px solid var(--primary-color);
   padding-bottom: 0px;
@@ -135,6 +135,7 @@ body {
 }
 
 .bill-box.billed-to {
+  width: 100%;
   background-color: #e3d6ff !important;
   padding: 10px;
 }
